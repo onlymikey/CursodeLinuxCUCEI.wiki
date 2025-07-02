@@ -59,7 +59,7 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
   <div align="center">
     <figure>
       <img
-        src="./img/cmd.jpg"
+        src="./img/cmd.webp"
         alt="CMD"
       >
       <figcaption>Fig. 2: CMD</figcaption>

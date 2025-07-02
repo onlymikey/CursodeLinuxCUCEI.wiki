@@ -86,7 +86,7 @@ desarrollar un UNIX portable.
   <div align="center">
     <figure>
       <img
-        src="./img/ken-thompson_dennis-ritchie.jpg"
+        src="./img/ken-thompson_dennis-ritchie.webp"
         alt="Ken Thompson y Dennis Ritchie"
       >
       <figcaption>Fig. 4: Ken Thompson y Dennis Ritchie</figcaption>
@@ -134,7 +134,7 @@ de código abierto denominado GNU.
 <div align="center">
   <figure>
     <img
-      src="./img/GNU-project.jpg"
+      src="./img/GNU-project.webp"
       alt="Proyecto GNU"
     >
     <figcaption>Fig. 5: Proyecto GNU</figcaption>
@@ -181,7 +181,7 @@ importantes de la historia.
 <div align="center">
   <figure>
     <img
-      src="./img/linus-torvalds-nvidia.jpg"
+      src="./img/linus-torvalds-nvidia.webp"
       alt="Linus Torvalds"
     >
     <figcaption>Fig. 7: Linus Torvalds</figcaption>
@@ -191,7 +191,7 @@ importantes de la historia.
 <div align="center">
   <figure>
     <img
-      src="./img/linus-os-project-email.jpg"
+      src="./img/linus-os-project-email.webp"
       alt="Linus Torvalds' email about is OS project"
     >
     <figcaption>

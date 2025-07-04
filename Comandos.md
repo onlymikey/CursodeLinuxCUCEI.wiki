@@ -63,12 +63,12 @@ El comando `type` es un comando que, dado el nombre de un comando, devuelve
 información sobre el comando para determinar qué tipo de comando es. Existen
 cuatro tipos de comandos:
 
-- **Ejecutables**: Programas compilados o interpretados. Se encuentran
+- **Ejecutables:** Programas compilados o interpretados. Se encuentran
   típicamente en el directorio `/bin` o `/usr/bin/`. Por ejemplo:
   - **Programa compilado:** Archivo binario generado al compilar un código,
     capaz de ser ejecutado.
 
-  - **Programa interpretado**: Scripts de programas escritos en lenguajes
+  - **Programa interpretado:** Scripts de programas escritos en lenguajes
     interpretados (e.g., shell, Perl, Python, Ruby).
 
   ```bash

@@ -28,7 +28,7 @@ interactuar con los servicios del sistema:
 - **Mobile:** Optimizados para pantallas táctiles y recursos limitados. Algunos
   ejemplos son:
   - Android (basado en Linux)
-  - iOS (basado en Unix)
+  - iOS (basado en UNIX)
   - HarmonyOS
 
 - **Server/Servidor:** Diseñados para alta estabilidad, seguridad y manejo de
@@ -50,15 +50,15 @@ El **kernel** es el **núcleo central del sistema operativo**. Opera en el nivel
 más bajo, interactuando directamente con el hardware y gestionando recursos
 críticos:
 
-- **Gestión de procesos**: Crea, detiene y prioriza programas en ejecución
+- **Gestión de procesos:** Crea, detiene y prioriza programas en ejecución
   (multitarea).
 
-- **Gestión de memoria**: Asigna RAM a procesos y maneja memoria virtual (swap).
+- **Gestión de memoria:** Asigna RAM a procesos y maneja memoria virtual (swap).
 
-- **Controladores**: Comunica el SO con dispositivos físicos (e.g., tarjetas de
+- **Controladores:** Comunica el SO con dispositivos físicos (e.g., tarjetas de
   red, discos duros).
 
-- **Llamadas al sistema**: API para que los programas soliciten servicios del SO
+- **Llamadas al sistema:** API para que los programas soliciten servicios del SO
   (e.g., abrir un archivo).
 
 ## Tipos de Kernel

@@ -8,7 +8,7 @@ archivos, reproducir música, navegar por internet).
 
 La **shell** es la encargada de convertir los comandos introducidos, a través de
 la terminal, en instrucciones con las que el computador pueda trabajar, para
-conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
+conseguir una respuesta y proporcionársela al usuario a través de la terminal.
 
 ## Shells en Linux y macOS
 
@@ -17,7 +17,7 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
 - **BASH (Bourne Again Shell):** Desarrollado por el proyecto GNU. BASH es el
   shell predeterminado en la mayoría de sistemas UNIX/UNIX-like, incluyendo
   Linux y macOS. Ofrece una amplia gama de características y es ampliamente
-  utilizado. Incorpora funciones de ksh y C shell.
+  utilizado. Incorpora funciones de Ksh y C shell.
 
   <div align="center">
     <figure>
@@ -28,7 +28,7 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
     </figure>
   </div>
 
-- **SH (Bourne Shell)**: El shell original de UNIX desarrollado por Bill Boy en
+- **SH (Bourne Shell):** El shell original de UNIX desarrollado por Bill Boy en
   la _University of California, Berkeley_. Fue el primer shell dentro de los
   sistemas UNIX.
 
@@ -114,7 +114,7 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
 
 ### Alternativas
 
-- **[WSL (Windows Subsystem for Linux)](/Instalacion-de-Linux#wsl-windows-subsystem-for-linux)**:
+- **[WSL (Windows Subsystem for Linux)](/Instalacion-de-Linux#wsl-windows-subsystem-for-linux):**
 WSL no es una shell sino una funcionalidad de Windows que permite correr un
 entorno de Linux en Windows 10/11, sin la necesidad de máquinas virtuales o
 dual-boot. Esto te permite usar shells en un entorno de Linux en Windows.
@@ -168,26 +168,26 @@ dual-boot. Esto te permite usar shells en un entorno de Linux en Windows.
   <https://www.youtube.com/watch?v=YUCXzp8n93U>
 
 - ThioJoe (julio 25, 2020). _Windows Powershell vs Command Prompt: What's The
-  Difference Anyway?_. Recuperado el 04 de diciembre de 2023 de
+  Difference Anyway?_. \[Archivo de video\]. YouTube.
   <https://www.youtube.com/watch?v=H0gwnFV_SFs>
 
 - TioJoe (septiembre 07, 2022). _Windows PowerShell vs PowerShell Core - What Is
-  It?_. Recuperado el 04 de diciembre de 2023 de
+  It?_. \[Archivo de video\]. YouTube.
   <https://www.youtube.com/watch?v=PqHfuaF2EiY>
 
 - Microsoft (junio 28, 2023). _What is PowerShell?_. Recuperado el 04 de
   diciembre de 2023 de
   <https://learn.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7.4>
 
-- Microsoft (noviembre 06, 2023). What is Windows PowerShell? Recuperado el 04
-  de diciembre de 2023 de
+- Microsoft (noviembre 06, 2023). _What is Windows PowerShell?_. Recuperado el
+  04 de diciembre de 2023 de
   <https://learn.microsoft.com/en-us/powershell/scripting/windows-powershell/overview?view=powershell-7.4>
 
-- DavidOchoBits (marzo 25, 2019) _Las 5 mejores shell para GNU/Linux_.
+- DavidOchoBits (marzo 25, 2019). _Las 5 mejores shell para GNU/Linux_.
   Recuperado el 04 de diciembre de 2023 de
   <https://www.ochobitshacenunbyte.com/2019/03/25/las-5-mejores-shell-para-gnu-linux/>
 
-- Mcfarlin T. (mayo 01, 2018) _A Quick Guide to Shells in macOS_. Recuperado el
+- Mcfarlin T. (mayo 01, 2018). _A Quick Guide to Shells in macOS_. Recuperado el
   04 de diciembre de 2023 de <https://tommcfarlin.com/shells-in-macos/>
 
 - GNU (s.f.). _GNU BASH_. <https://www.gnu.org/software/bash/>

@@ -23,7 +23,7 @@ La **terminal** es un dispositivo electrónico utilizado para mandar comandos
 (input) al mainframe y visualizar los resultados (output). Existen dos tipos de
 terminal:
 
-- **Teletipo (tty)**: Tipo de terminal en la que los comandos se introducían a
+- **Teletipo (tty):** Tipo de terminal en la que los comandos se introducían a
   través de una especie de máquina de escribir. El comando es escrito en papel y
   a continuación el resultado es impreso.
 
@@ -36,7 +36,7 @@ terminal:
     </figure>
   </div>
 
-- **Terminal de video (vt)**: Tipo de terminal en la que los comandos se
+- **Terminal de video (vt):** Tipo de terminal en la que los comandos se
   introducían a través de un teclado. Tanto el comando como el resultado se
   visualizan en una pantalla.
 
@@ -94,21 +94,21 @@ desarrollar un UNIX portable.
 El SO **UNIX** trajo una serie de características que fueron un pilar
 fundamental para el desarrollo de SO's, entre ellas se encuentran:
 
-- **Usuario root**:
+- **Usuario root:**
   - uid: 0
   - gid: 0
 
-- **Fork**: Función que permitió la gestión de procesos _multitasking_.
+- **Fork:** Función que permitió la gestión de procesos _multitasking_.
   Implementó un sistema de procesos jerárquico.
 
-- **Sistema de archivos jerárquico**: Dónde el sistema parte de la raíz y tiene
+- **Sistema de archivos jerárquico:** Dónde el sistema parte de la raíz y tiene
   una serie de carpetas con un propósito específico.
 
 - **La forma de interactuar con la terminal**
   - Capacidad de utilizar la salida de un comando como la entrada de otro
     comando.
 
-- **Filosofía de diseño**:
+- **Filosofía de diseño:**
   - Todo es un archivo
   - Haz una cosa y hazla bien
 
@@ -157,7 +157,7 @@ kernel del proyecto **GNU**.
 
 ### El Proyecto Linux
 
-El filandes **Linus Torvalds** en 1991, cansado de las licencias del SO Minix
+El finlandés **Linus Torvalds** en 1991, cansado de las licencias del SO Minix
 (sistema UNIX-like desarrollado con fines educativos) empezó a desarrollar, como
 pasatiempo, un kernel gratuito y libre basado en UNIX. Porteó herramientas del
 proyecto GNU, validando que estas funcionaban en su kernel. Por último, envío un
@@ -220,7 +220,7 @@ distribuciones (o distros), o sabores (flavors) de Linux.
   <https://github.com/MaheshShukla1/Linux-Basic-to-Advanced-Notes/wiki/Introduction-to-Linux-Operating-System>
 
 - Contando Bits (abril 08, 2024). _✅ Curso de LINUX Ubuntu Básico Desde Cero
-  Gratis en Español \[Completo\] 2024_. \[Archivo de video\]. Youtube.
+  Gratis en Español \[Completo\] 2024_. \[Archivo de video\]. YouTube.
   <https://www.youtube.com/watch?v=woLS7yc95j0&list=PLG1hKOHdoXktPkbN_sxqr1fLqDle8wnOh>
 
 - Stallman, R. (s.f.). _The GNU Project_. Recuperado el 30 de marzo de 2025 de
@@ -236,10 +236,10 @@ distribuciones (o distros), o sabores (flavors) de Linux.
   <https://www.coursera.org/learn/linux-and-sql/supplement/wJh3U/more-linux-distributions>
 
 - eimnwux (abril 18, 2025). _Cómo UNIX Sentó las Bases de GNU/Linux_. \[Archivo
-  de video\]. Youtube. <http://www.youtube.com/watch?v=R4znx49SLxA&t=2s>
+  de video\]. YouTube. <http://www.youtube.com/watch?v=R4znx49SLxA&t=2s>
 
 - eimnwux (abril 18, 2025). _Cómo Nació GNU/Linux: Software Libre y una Chispa
-  Explosiva_. \[Archivo de video\]. Youtube.
+  Explosiva_. \[Archivo de video\]. YouTube.
   <https://www.youtube.com/watch?v=Rch039H0SL4>
 
 - _ELI5: What exactly GNU/Linux and what's the difference between them? What is

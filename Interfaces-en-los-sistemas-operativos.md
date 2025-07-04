@@ -41,9 +41,9 @@ _automatización de tareas_ (_shell scripting_).
 
 #### Tipos de terminales
 
-- **Terminal**: Dispositivo electrónico utilizado para mandar comandos (input)
+- **Terminal:** Dispositivo electrónico utilizado para mandar comandos (input)
   al mainframe y visualizar los resultados (output).
-  - **Teletipo (tty)**: Tipo de terminal en la que los comandos se introducían a
+  - **Teletipo (tty):** Tipo de terminal en la que los comandos se introducían a
     través de una especie de máquina de escribir. El comando es escrito en papel
     y a continuación el resultado es impreso.
 
@@ -56,7 +56,7 @@ _automatización de tareas_ (_shell scripting_).
       </figure>
     </div>
 
-  - **Terminal de video (vt)**: Tipo de terminal en la que los comandos se
+  - **Terminal de video (vt):** Tipo de terminal en la que los comandos se
     introducían a través de un teclado. Tanto el comando como el resultado se
     visualizan en una pantalla.
 
@@ -81,7 +81,7 @@ _automatización de tareas_ (_shell scripting_).
     </figure>
   </div>
 
-- **Pseudoterminal**: Terminal proporcionada a través de una aplicación de
+- **Pseudoterminal:** Terminal proporcionada a través de una aplicación de
   interfaz gráfica.
 
   <div align="center">
@@ -105,7 +105,7 @@ _automatización de tareas_ (_shell scripting_).
   <https://terminaldelinux.com/terminal/introduccion/que-es-terminal/>
 
 - Commit That Line (octubre 11, 2021). _LA TERMINAL: ¿Qué es y para qué sirve?
-  \| Introducción a la terminal Ep. 1_. \[Archivo de video\]. Youtube.
+  \| Introducción a la terminal Ep. 1_. \[Archivo de video\]. YouTube.
   <https://www.youtube.com/watch?v=3xQRR3iNqDQ>
 
 - IONOS (enero 28, 2021). _¿Qué es una interfaz gráfica de usuario (GUI)?_.
@@ -113,5 +113,5 @@ _automatización de tareas_ (_shell scripting_).
   <https://www.ionos.mx/digitalguide/paginas-web/desarrollo-web/que-es-una-gui/>
 
 - eminwux (abril 29, 2025). _La Transmutación de la Terminal: De la Teletipo al
-  Kernel Linux_. \[Archivo de video\]. Youtube.
+  Kernel Linux_. \[Archivo de video\]. YouTube.
   <https://www.youtube.com/watch?v=xD8p3PNhChE>

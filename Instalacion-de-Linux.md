@@ -11,17 +11,17 @@ Para instalar un SO operativo se requiere crear un medio de instalación, con el
 SO operativo a instalar. Existen varias herramientas para crear medios de
 instalación, tales como:
 
-- **Rufus**: Disponible en Windows. Ofrece opciones adicionales para SO's
+- **Rufus:** Disponible en Windows. Ofrece opciones adicionales para SO's
   Windows.
 
-- **Ventoy**: Disponible en Windows y Linux. Permite un medio multi-boot, es
+- **Ventoy:** Disponible en Windows y Linux. Permite un medio multi-boot, es
   decir, un medio con imágenes (ISO's) de múltiples SO's.
 
-- **Balena Etcher**: Diponible en Windows, Linux y macOS. Permite crear medios
+- **Balena Etcher:** Disponible en Windows, Linux y macOS. Permite crear medios
   booteables en casi cualquier medio, especialmente tarjetas SD. No soporta la
   creación de medios para SO's Windows.
 
-- **WoeUSB**: Disponible en Linux. Permite crear medios booteables de Windows en
+- **WoeUSB:** Disponible en Linux. Permite crear medios booteables de Windows en
   Linux.
 
 ### Dual-Boot/Multi-Boot
@@ -81,12 +81,12 @@ que corran simultáneamente, compartiendo recursos del sistema. Esto se hace
 mediante la tecnología **Hyper-V** y un software **máquina virtual (VM)**.
 Existen dos tipos de hypervisor:
 
-- **Hypervisor tipo 2**: Consiste en ejecutar un software de virtualización tal
+- **Hypervisor tipo 2:** Consiste en ejecutar un software de virtualización tal
   como VirtualBox, VMware o Hyper-V instalado en un SO operativo. Este software
   permite instalar y múltiples SOs operativo encima de otro SO, permitiéndote
   dividir los recursos de la máquina y los SO's entre sí.
 
-- **Hypervisor tipo 1**: También llamado enfoque "bare metal". Consiste en
+- **Hypervisor tipo 1:** También llamado enfoque "bare metal". Consiste en
   utilizar un software instalado directamente en una máquina, (típicamente un
   servidor) tales como KVM, RHEV, Xen, o VMware vSphere. Este software permite
   instalar, administrar y ejecutar múltiples SO's simultáneamente. Esta solución
@@ -99,12 +99,12 @@ Existen dos tipos de hypervisor:
 permite correr un entorno de Linux en Windows 10/11, sin la necesidad de
 máquinas virtuales o dual-boot. Existen dos versiones
 
-- **WSL 1**: Utiliza una capa de traducción para ejecutar binarios Linux en
+- **WSL 1:** Utiliza una capa de traducción para ejecutar binarios Linux en
   Windows, pero no incluye un núcleo Linux completo. Proporciona un entorno
   Linux básico, pero con algunas limitaciones, como un rendimiento más lento y
   una compatibilidad limitada con las llamadas al sistema.
 
-- **WSL 2**: Utiliza un núcleo Linux real, que se ejecuta dentro de una máquina
+- **WSL 2:** Utiliza un núcleo Linux real, que se ejecuta dentro de una máquina
   virtual (VM) de utilidades ligeras, para proporcionar una experiencia Linux
   más nativa en Windows. Ofrece un rendimiento mejorado, compatibilidad total
   con las llamadas al sistema y una mejor integración con Windows. WSL 2 es la
@@ -121,14 +121,14 @@ Una live USB/CD es ideal para pruebas, recuperación de sistemas, o uso temporal
 
 ## Referencias
 
-- Arch Linux Wiki (s.f.) _Partitioning_. Recuperado el 01 de julio de 2025.
+- Arch Linux Wiki (s.f.). _Partitioning_. Recuperado el 01 de julio de 2025.
   <https://wiki.archlinux.org/title/Partitioning#Example_layouts>
 
-- Arch Linux Wiki (s.f.) _Dual boot with Windows_. Recuperado el 01 de julio
+- Arch Linux Wiki (s.f.). _Dual boot with Windows_. Recuperado el 01 de julio
   de 2025. <https://wiki.archlinux.org/title/Dual_boot_with_Windows>
 
-- Arch Linux Wiki (s.f.) _Arch boot process_. Recuperado el 01 de julio de 2025.
-  <https://wiki.archlinux.org/title/Arch_boot_process#Boot_loader>
+- Arch Linux Wiki (s.f.). _Arch boot process_. Recuperado el 01 de julio
+  de 2025. <https://wiki.archlinux.org/title/Arch_boot_process#Boot_loader>
 
 - Microsoft Learn (mayo 21, 2025). _What is the Windows Subsystem for Linux?_.
   <https://learn.microsoft.com/en-us/windows/wsl/about>

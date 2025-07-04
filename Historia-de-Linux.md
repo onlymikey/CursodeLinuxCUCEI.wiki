@@ -187,8 +187,6 @@ importantes de la historia.
       src="./img/linus-os-project-email.webp"
       alt="Linus Torvalds' email about is OS project"
     >
-      Fig. 8: Email de Linus Torvalds anunciando su proyecto de su SO
-    </figcaption>
   </figure>
 </div>
 

@@ -14,9 +14,10 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
 
 ### Predeterminadas
 
-- **BASH (Bourne Again Shell):** BASH es el shell predeterminado en la mayoría
-  de sistemas Unix, incluyendo Linux y macOS. Ofrece una amplia gama de
-  características y es ampliamente utilizado.
+- **BASH (Bourne Again Shell):** Desarrollado por el proyecto GNU. BASH es el
+  shell predeterminado en la mayoría de sistemas UNIX/UNIX-like, incluyendo
+  Linux y macOS. Ofrece una amplia gama de características y es ampliamente
+  utilizado. Incorpora funciones de ksh y C shell.
 
   <div align="center">
     <figure>
@@ -27,26 +28,37 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
     </figure>
   </div>
 
+- **SH (Bourne Shell)**: El shell original de UNIX desarrollado por Bill Boy en
+  la _University of California, Berkeley_. Fue el primer shell dentro de los
+  sistemas UNIX.
+
 - **Zsh (Z shell):** Zsh es otro shell popular que mejora y amplía las
-  características de BASH. Es conocido por su potencia y flexibilidad.
+  características de BASH. Zsh ha sido diseñado para un uso interactivo y
+  también para ser un lenguaje poderoso de scripting.
 
 ### Alternativas
 
+- **Fish (Friendly Interactive Shell):** Es un shell que se centra en la
+  facilidad de uso y la interactividad. Fish es capaz de proporcionar
+  autocompletado a través de las páginas man de nuestro equipo. Fish no es una
+  shell POSIX por lo que puede tener problemas de compatibilidad con scripts.
+  Fish está disponible para macOS, Linux, BSD y Windows.
+
+- **Ksh (Korn Shell):** Ksh es un shell desarrollado por David Korn en los
+  laboratorios BELL. Ksh intenta integrar funciones de otras shells tal como SH
+  y Csh. Fue desarrollado antes que BASH.
+
+- **Csh (C Shell):** Shell que proporciona una sintaxis similar al lenguaje de
+  programación C. Es preferido por algunos usuarios, especialmente los
+  administradores de red que se sienten cómodos con los conceptos de
+  programación de C. El carácter `%` indica su uso.
+
+- **Tcsh:** Shell de UNIX retrocompatible con Csh. Es prácticamente Csh con
+  completado de archivos y edición de línea de comandos.
+
 - **PowerShell Core:** Es una versión multiplataforma de PowerShell que se
-  ejecuta en SO's como Windows, Linux y macOS.
-
-- **Fish Shell:** Es un shell que se centra en la facilidad de uso y la
-  interactividad.
-
-- **Ksh (Korn Shell):** Ofrece características combinadas de shells como Bash y
-  Csh. Es utilizado en algunos entornos empresariales.
-
-- **Csh (C Shell):** Un shell que proporciona una sintaxis diferente y algunas
-  características adicionales.
-
-- **Tcsh:** Es una versión mejorada de Csh y se utiliza en algunos entornos,
-  especialmente por usuarios que prefieren ciertas características adicionales,
-  como la capacidad de autocompletar utilizando la tecla Tab.
+  ejecuta en SO's como Windows, Linux y macOS. A partir de la versión 7.0, se le
+  cambió el nombre a simplemente PowerShell.
 
 ## Shells en Windows
 
@@ -102,9 +114,10 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
 
 ### Alternativas
 
-- **WSL (Windows Subsystem for Linux):** No es un shell por sí mismo, pero
-  proporciona acceso a varios shells de Linux, como Bash, dentro de un entorno
-  Windows.
+- **[WSL (Windows Subsystem for Linux)](/Instalacion-de-Linux#wsl-windows-subsystem-for-linux)**:
+WSL no es una shell sino una funcionalidad de Windows que permite correr un
+entorno de Linux en Windows 10/11, sin la necesidad de máquinas virtuales o
+dual-boot. Esto te permite usar shells en un entorno de Linux en Windows.
 
   <div align="center">
     <figure>
@@ -117,7 +130,7 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
 
 - **Git Bash:** Proporciona una interfaz de línea de comandos para Git, y
   también incluye un entorno Bash que permite ejecutar comandos Bash y utilizar
-  herramientas de Unix en Windows.
+  herramientas de UNIX en Windows.
 
   <div align="center">
     <figure>
@@ -128,7 +141,7 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
     </figure>
   </div>
 
-- **Cygwin:** Proporciona un entorno similar al de Unix en Windows, incluyendo
+- **Cygwin:** Proporciona un entorno similar al de UNIX en Windows, incluyendo
   un shell Bash.
 
   <div align="center">
@@ -140,8 +153,11 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
     </figure>
   </div>
 
-- **Fish Shell:** Es un shell que se centra en la facilidad de uso y la
-  interactividad.
+- **Fish (Friendly Interactive Shell):** Es un shell que se centra en la
+  facilidad de uso y la interactividad. Fish es capaz de proporcionar
+  autocompletado a través de las páginas man de nuestro equipo. Fish no es una
+  shell POSIX por lo que puede tener problemas de compatibilidad con scripts.
+  Fish está disponible para macOS, Linux, BSD y Windows.
 
 <div style="page-break-after: always;"></div>
 
@@ -173,3 +189,9 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
 
 - Mcfarlin T. (mayo 01, 2018) _A Quick Guide to Shells in macOS_. Recuperado el
   04 de diciembre de 2023 de <https://tommcfarlin.com/shells-in-macos/>
+
+- GNU (s.f.). _GNU BASH_. <https://www.gnu.org/software/bash/>
+
+- geeksforgeeks (diciembre 22, 2022). _Shell Scripting - Difference between Korn
+  Shell and Bash shell_. Recuperado el 4 de julio de 2025 de
+  <https://www.geeksforgeeks.org/linux-unix/shell-scripting-difference-between-korn-shell-and-bash-shell/>

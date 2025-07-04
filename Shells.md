@@ -24,7 +24,6 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
         src="./img/ubuntu-terminal.webp"
         alt="BASH"
       >
-      <figcaption>Fig. 1: BASH</figcaption>
     </figure>
   </div>
 
@@ -62,7 +61,6 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
         src="./img/cmd.webp"
         alt="CMD"
       >
-      <figcaption>Fig. 2: CMD</figcaption>
     </figure>
   </div>
 
@@ -77,7 +75,6 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
         src="./img/pwsh.webp"
         alt="CMD"
       >
-      <figcaption>Fig. 3: PowerShell</figcaption>
     </figure>
   </div>
 
@@ -115,7 +112,6 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
         src="./img/wsl.webp"
         alt="CMD"
       >
-      <figcaption>Fig. 4: WSL</figcaption>
     </figure>
   </div>
 
@@ -129,7 +125,6 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
         src="./img/git-bash.webp"
         alt="Git Bash"
       >
-      <figcaption>Fig. 5: Git Bash</figcaption>
     </figure>
   </div>
 
@@ -142,7 +137,6 @@ conseguir una respuesta y proporcionarsela al usuario a través de la terminal.
         src="./img/cygwin.webp"
         alt="Cygwin"
       >
-      <figcaption>Fig. 6: Cygwin</figcaption>
     </figure>
   </div>
 

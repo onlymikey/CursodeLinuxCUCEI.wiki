@@ -16,7 +16,6 @@ solo tenían soporte para solo un usuario, para solo una terminal.
       src="./img/mainframe.webp"
       alt="Mainframe"
     >
-    <figcaption>Fig. 1: Mainframe</figcaption>
   </figure>
 </div>
 
@@ -34,7 +33,6 @@ terminal:
         src="./img/tty.webp"
         alt="Teletipo"
       >
-      <figcaption>Fig. 2: Teletipo</figcaption>
     </figure>
   </div>
 
@@ -48,7 +46,6 @@ terminal:
         src="./img/vt.webp"
         alt="Terminal de video"
       >
-      <figcaption>Fig. 3: Terminal de video</figcaption>
     </figure>
   </div>
 
@@ -89,7 +86,6 @@ desarrollar un UNIX portable.
         src="./img/ken-thompson_dennis-ritchie.webp"
         alt="Ken Thompson y Dennis Ritchie"
       >
-      <figcaption>Fig. 4: Ken Thompson y Dennis Ritchie</figcaption>
     </figure>
   </div>
 
@@ -137,7 +133,6 @@ de código abierto denominado GNU.
       src="./img/GNU-project.webp"
       alt="Proyecto GNU"
     >
-    <figcaption>Fig. 5: Proyecto GNU</figcaption>
   </figure>
 </div>
 
@@ -147,7 +142,6 @@ de código abierto denominado GNU.
       src="./img/richard-stallman.webp"
       alt="Richard Stallman"
     >
-    <figcaption>Fig. 6: Richard Stallman</figcaption>
   </figure>
 </div>
 
@@ -184,7 +178,6 @@ importantes de la historia.
       src="./img/linus-torvalds-nvidia.webp"
       alt="Linus Torvalds"
     >
-    <figcaption>Fig. 7: Linus Torvalds</figcaption>
   </figure>
 </div>
 
@@ -194,7 +187,6 @@ importantes de la historia.
       src="./img/linus-os-project-email.webp"
       alt="Linus Torvalds' email about is OS project"
     >
-    <figcaption>
       Fig. 8: Email de Linus Torvalds anunciando su proyecto de su SO
     </figcaption>
   </figure>

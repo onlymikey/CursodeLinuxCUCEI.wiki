@@ -20,7 +20,6 @@ intuitiva.
       src="./img/ubuntu-desktop.webp"
       alt="Escritorio de Ubuntu"
     >
-    <figcaption>Fig. 1: Escritorio de Ubuntu</figcaption>
   </figure>
 </div>
 
@@ -54,7 +53,6 @@ _automatización de tareas_ (_shell scripting_).
           src="./img/tty.webp"
           alt="Teletipo"
         >
-        <figcaption>Fig. 2: Teletipo</figcaption>
       </figure>
     </div>
 
@@ -68,7 +66,6 @@ _automatización de tareas_ (_shell scripting_).
           src="./img/vt.webp"
           alt="Terminal de video"
         >
-        <figcaption>Fig. 3: Terminal de video</figcaption>
       </figure>
     </div>
 
@@ -81,7 +78,6 @@ _automatización de tareas_ (_shell scripting_).
         src="./img/os-terminal.webp"
         alt="Terminal virtual"
       >
-      <figcaption>Fig. 4: Terminal virtual</figcaption>
     </figure>
   </div>
 
@@ -94,7 +90,6 @@ _automatización de tareas_ (_shell scripting_).
         src="./img/ubuntu-terminal.webp"
         alt="Terminal de Ubuntu"
       >
-      <figcaption>Fig. 5: Terminal de Ubuntu</figcaption>
     </figure>
   </div>
 

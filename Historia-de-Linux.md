@@ -64,7 +64,7 @@ muertos_.
 > en el cual los procesos se forman y se ejecutan secuencialmente (a través de
 > una cola).
 
-### El Proyecto UNIX
+### El proyecto UNIX
 
 **UNIX** fue un proyecto desarrollado en los laboratorios AT&T bell en los 70s.
 Fue iniciado por **Ken Thompson** en 1969. UNIX planteaba ser un sistema que
@@ -121,7 +121,7 @@ fundamental para el desarrollo de SO's, entre ellas se encuentran:
 
 ## Orígenes de Linux
 
-### El Proyecto GNU
+### El proyecto GNU
 
 El proyecto **GNU (GNU's Not UNIX)** fue iniciado por **Richard Stallman** en
 1983 con el objetivo de desarrollar un SO basado en UNIX, completamente libre y
@@ -155,7 +155,7 @@ del kernel. Como parte del desarrollo del proyecto GNU, Richard Stallman en 1990
 comenzó a desarrollar el proyecto **GNU Hurd**, el cual planteaba desarrollar el
 kernel del proyecto **GNU**.
 
-### El Proyecto Linux
+### El proyecto Linux
 
 El finlandés **Linus Torvalds** en 1991, cansado de las licencias del SO Minix
 (sistema UNIX-like desarrollado con fines educativos) empezó a desarrollar, como

@@ -1,8 +1,8 @@
 <!-- @format -->
 
-# Introducción a los Comandos
+# Introducción a los comandos
 
-## Qué es un Comando
+## Qué es un comando
 
 Un **comando** en un _instrucción_ que enviamos a través de la _terminal_ hacia
 la _shell_ para que el ordenador realice cierta acción.
@@ -10,14 +10,14 @@ la _shell_ para que el ordenador realice cierta acción.
 El _comando_ puede estar acompañado de _opciones_, _parámetros_ y otros
 elementos.
 
-## Sintaxis de Un Comando
+## Sintaxis de un comando
 
 La sintaxis de un _comando_ puede variar según el tipo y su función, sin embargo
 existe una _sintaxis básica_ que todos, sino la mayoría de los comandos
 comparten:
 
 ```shell
-Comando  [opciones] [argumentos]
+Comando [opciones] [argumentos]
 ```
 
 > [!NOTE]
@@ -150,7 +150,7 @@ cuatro tipos de comandos:
   cd is a shell builtin
   ```
 
-## Alias y Funciones Persistentes
+## Alias y funciones persistentes
 
 Al crear un alias o una función en la terminal, esta solo es válida durante la
 sesión de la terminal, es decir, es temporal. Para asegurarnos de que estas sean

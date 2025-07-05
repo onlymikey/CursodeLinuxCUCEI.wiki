@@ -1,8 +1,8 @@
 <!-- @format -->
 
-# Tipos de Instalación de Linux
+# Tipos de instalación de Linux
 
-## Instalación Nativa (Bare Metal)
+## Instalación nativa (bare metal)
 
 La **instalación nativa (bare metal)** es aquella en la que el SO es instalado
 directamente en el dispositivo, específicamente en el disco duro.
@@ -24,14 +24,14 @@ instalación, tales como:
 - **WoeUSB:** Disponible en Linux. Permite crear medios booteables de Windows en
   Linux.
 
-### Dual-Boot/Multi-Boot
+### Dual-boot/multi-boot
 
 Por lo general, a las computadoras se le pueden instalar múltiples SOs, ya sea
 en el mismo disco duro (diferentes particiones) o en diferentes. Se puede
 utilizar el _boot manager_ del BIOS/UEFI o instalar un _boot loader_ como GRUB
 para decidir que SO operativo bootear (arrancar).
 
-#### Dual-Boot/Multi-Boot Layouts
+#### Dual-boot/multi-boot layouts
 
 ##### UEFI/GPT
 
@@ -69,7 +69,7 @@ sda     477G disk
 ├─sda4  147G part ext4             /home      # Linux home (optional)
 ```
 
-## Máquina Virtual (Virtualización)
+## Máquina virtual (virtualización)
 
 > [!IMPORTANT]
 >

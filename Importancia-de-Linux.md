@@ -14,7 +14,7 @@ a fin. Linux es esencial y de vital importancia en áreas tales como:
 - Bases de datos
 - Web hosting
 
-## Por Qué Usar Linux (Ventajas)
+## Por qué usar Linux (ventajas)
 
 **Linux** es caracteriza por ser:
 
@@ -45,7 +45,7 @@ a fin. Linux es esencial y de vital importancia en áreas tales como:
 - **Herramientas nativas:** Mejor soporte para desarrollo, redes y
   ciberseguridad (Python, Docker, etc.)
 
-## Por Qué No Usar Linux (Desventajas)
+## Por qué no usar Linux (desventajas)
 
 - **Compatibilidad de software:** Algunas aplicaciones no están disponibles en
   Linux (e.g., Adobe Suite, muchos juegos AAA). Sin embargo, es posible ejecutar

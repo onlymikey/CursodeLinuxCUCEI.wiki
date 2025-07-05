@@ -87,7 +87,7 @@ Además de RHEL, Red Hat cuenta con variantes tales como:
 - [Red Hat Enterprise Linux in the cloud](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux/cloud)
 - [Red Hat Enterprise Linux AI](https://www.redhat.com/en/products/ai/enterprise-linux-ai)
 
-## Tipos de Distribuciones
+## Tipos de distribuciones
 
 A continuación se muestran las distribuciones más populares categorizadas según
 sus características o propósito.
@@ -117,7 +117,7 @@ sus características o propósito.
 | Gentoo     | Compilada desde código para máximo control     | Enoch     |
 | Slackware  | Una de las distros más antiguas y minimalistas | SLS       |
 
-### Super Ligeras (<500 MB RAM)
+### Superligeras (<500 MB RAM)
 
 | Distro      | Descripción                              | Basada en |
 | ----------- | ---------------------------------------- | --------- |
@@ -158,7 +158,7 @@ sus características o propósito.
 | SteamOS  | Optimizada para Steam y SteamDeck. Garantiza eficiencia y compatibilidad de juegos      | Arch Linux |
 | Pop!\_OS | No es desarrollada para juegos, pero incluye soporte para drivers NVIDIA/AMD integrados | Ubuntu     |
 
-### Enterprise/Servidores
+### Enterprise/servidores
 
 | Distro                          | Descripción                                            | Basada en |
 | ------------------------------- | ------------------------------------------------------ | --------- |

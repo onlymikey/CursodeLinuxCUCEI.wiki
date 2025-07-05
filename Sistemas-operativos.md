@@ -1,8 +1,8 @@
 <!-- @format -->
 
-# Sistemas Operativos
+# Sistemas operativos
 
-## Qué es un Sistema Operativo
+## Qué es un sistema operativo
 
 Un **sistema operativo (SO)** es un conjunto de programas que actúan como
 intermediario entre el **hardware** (componentes físicos) y el software
@@ -16,7 +16,7 @@ intermediario entre el **hardware** (componentes físicos) y el software
 El SO provee **interfaces de usuario**, programas que permiten a los usuarios
 interactuar con los servicios del sistema:
 
-## Tipos de Sistemas Operativos
+## Tipos de sistemas operativos
 
 - **Desktop/Escritorio:** Enfocados en interactividad y usabilidad para usuarios
   finales. Algunos ejemplos son:
@@ -44,7 +44,7 @@ interactuar con los servicios del sistema:
   - Automóviles (QNX)
   - IoT (Raspberry Pi OS)
 
-## Qué es un Kernel
+## Qué es un kernel
 
 El **kernel** es el **núcleo central del sistema operativo**. Opera en el nivel
 más bajo, interactuando directamente con el hardware y gestionando recursos
@@ -61,7 +61,7 @@ críticos:
 - **Llamadas al sistema:** API para que los programas soliciten servicios del SO
   (e.g., abrir un archivo).
 
-## Tipos de Kernel
+## Tipos de kernel
 
 ### Monolítico
 
@@ -85,7 +85,7 @@ críticos:
   - QNX (usado en sistemas médicos y automóviles)
   - MINIX
 
-### Kernel Híbrido
+### Kernel híbrido
 
 - Combina aspectos de núcleos monolíticos y microkernels.
 

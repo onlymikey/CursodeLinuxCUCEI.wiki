@@ -2,37 +2,122 @@
 
 # Distribuciones de Linux
 
+## Qué es una distribución
+
 Linux es una **familia de sistemas operativos** personalizables llamados
-**distribuciones** (distros), también conocidos como sabores (flavors). Cada
-distro combina:
+**distribuciones** (distros), también conocidos como sabores (flavors). Una
+**distribución** es un paquete de software compuesto normalmente por:
 
 - Kernel Linux
 - Herramientas GNU
+- Herramientas de gestión
+- Utilidades
 - Entorno de escritorio
-- Gestor de paquetes
-- Software preinstalado
+- Package manager (gestor de paquetes)
+- Software de aplicación
 
-## Fáciles
+Una distribución se encarga de configurar el almacenamiento, construir el
+kernel, instalar drivers, e inclusive de instalar aplicaciones y utilidades para
+crear un sistema de cómputo funcional.
 
-| Distro     | Descripción                                          | Basada en |
-| ---------- | ---------------------------------------------------- | --------- |
-| Debian     | Estable, versátil y comunidad sólida                 | -         |
-| Ubuntu     | Sistema operativo popular y fácil para principiantes | Debian    |
-| Fedora     | Innovadora, ideal para desarrolladores               | Red Hat   |
-| Linux Mint | Estable y elegante, basado en Ubuntu                 | Ubuntu    |
-| MX Linux   | Ligera y estable con herramientas preinstaladas      | Debian    |
-| Deepin     | Interfaz visual moderna y fluida                     | Ubuntu    |
-| Zorin OS   | Diseñado para transición desde Windows/macOS         | Ubuntu    |
+## Distribuciones de Linux populares
 
-## Avanzadas
+Existen una infinidad de distribuciones de Linux. Cada distribución ha sido
+desarrollada con ciertos propósitos específicos, por ejemplo, Kali Linux para
+ciberseguridad, Debian para estabilidad, RHEL para entornos empresariales y Arch
+Linux para ser altamente personalizable.
+
+### Debian
+
+[Debian](https://www.debian.org/index.es.html) es una distro free-source que
+utiliza el kernel de Linux. Es conocido por ser estable, seguro y adherirse a
+los principios del software libre (_free software_). Utiliza el package manager
+**apt** para instalar y actualizar paquetes en línea, y **dpkg** para instalar
+paquetes `.deb`.
+
+### Ubuntu
+
+**[Ubuntu](https://ubuntu.com/)** es una distribución open-source basada en
+Debian. Es la distribución más popular junto a Debian. Fue creada por
+**Canonical**, una compañía que fue creada para hacer crecer a Ubuntu y acer
+dinero al proveer soporte. Utiliza el escritorio Gnome.
+
+#### Variantes de Ubuntu
+
+Ubuntu cuenta con varias variantes:
+
+- **[Lubuntu](https://lubuntu.me/):** Versión light de Ubuntu. Enfocado en
+  garantizar el mejor rendimiento. Utiliza el escritorio LXQt/LXDE.
+
+- **[Xubuntu](https://xubuntu.org/):** Versión de Ubuntu mantenida por la
+  comunidad. Enfocado en equilibrar el rendimiento, la usabilidad y la estética.
+  Utiliza el escritorio Xfce.
+
+- **[Kubuntu](https://kubuntu.org/):** Versión de Ubuntu mantenida por la
+  comunidad. Enfocado en proveer software KDE.
+
+### Kali Linux
+
+**[Kali Linux](https://www.kali.org/)** es una distro open-source basada en
+Debian. Fue creada principalmente para ser un reemplazo de la distribución
+Backtrack. Kali Linux es desarrollada para tareas de seguridad tales como
+pruebas de penetración (_penetration testing_ o _pent testing_), investigación
+de seguridad, la informática forense, e ingeniería inversa. Kali Linux es la
+distribución más popular en el mundo de la ciberseguridad.
+
+### Red Hat
+
+**Red Hat** comenzó como una distribución que introdujo el **Red Hat Package
+Manager (RPM)**. Eventualmente fue creada la compañía
+**[Red Hat](https://www.redhat.com/es)** con el propósito de comercializar su
+distribución a los negocios. Con el pasar del tiempo, Red Hat comenzó a
+enfocarse más en aplicaciones de servidores, tal como web y de archivos y lanzó
+el **Red Hat Enterprise Linux (RHEL)**.
+
+**[Red Hat Enterprise Linux (RHEL)](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)**
+es una distribución open-source comercial enfocada al mundo empresarial. Cuenta
+con una versión para servidor y otra para escritorio.
+
+#### Variantes de Red Hat
+
+Además de RHEL, Red Hat cuenta con variantes tales como:
+
+- [Red Hat Enterprise Linux for Workstations](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux/workstations)
+- [Red Hat Enterprise Linux Server](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux/server)
+- [Red Hat Enterprise Linux in the cloud](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux/cloud)
+- [Red Hat Enterprise Linux AI](https://www.redhat.com/en/products/ai/enterprise-linux-ai)
+
+## Tipos de Distribuciones
+
+A continuación se muestran las distribuciones más populares categorizadas según
+sus características o propósito.
+
+> [!IMPORTANT]
+>
+> Cabe destacar que las distros pueden pertenecer a diferentes categorías, sin
+> embargo fueron agregadas solo en la categoría que más destaca.
+
+### Fáciles
+
+| Distro     | Descripción                                                                                  | Basada en |
+| ---------- | -------------------------------------------------------------------------------------------- | --------- |
+| Debian     | Estable, versátil y comunidad sólida. Se adhiere a los printicipios del free software        | -         |
+| Ubuntu     | La distro más popular y con mayor cantidad de software compatible                            | Debian    |
+| Fedora     | Innovadora, para hardware, computación en la nube y contenedores.                            | Red Hat   |
+| Linux Mint | Estable, elegante y eficente. Disponible con el escritorio Cinnamon, Mate y Xfce             | Ubuntu    |
+| MX Linux   | Estable, elegante y eficente. Disponible con el escritorio Xfce, KDE y Fluxbox               | Debian    |
+| Deepin     | Seguro, estable y elegante. Desarrollado para otorgar un entorno para la mayoría de usuarios | Ubuntu    |
+| Zorin OS   | Diseñado para transicionar desde Windows/macOS. La versión Pro otorga licencias de software  | Ubuntu    |
+
+### Avanzadas
 
 | Distro     | Descripción                                    | Basada en |
 | ---------- | ---------------------------------------------- | --------- |
 | Arch Linux | Rolling-release, altamente personalizable      | -         |
-| Gentoo     | Compilada desde código para máximo control     | -         |
-| Slackware  | Una de las distros más antiguas y minimalistas | -         |
+| Gentoo     | Compilada desde código para máximo control     | Enoch     |
+| Slackware  | Una de las distros más antiguas y minimalistas | SLS       |
 
-## Super Ligeras (<500MB RAM)
+### Super Ligeras (<500 MB RAM)
 
 | Distro      | Descripción                              | Basada en |
 | ----------- | ---------------------------------------- | --------- |
@@ -40,24 +125,25 @@ distro combina:
 | Puppy Linux | Ultracompacta, ejecutable desde RAM      | -         |
 | Tiny Core   | Mínimo tamaño (~15MB), altamente modular | -         |
 
-## Ligeras (1GB+ RAM)
+### Ligeras (1 GB+ RAM)
 
-| Distro        | Descripción                                   | Basada en |
-| ------------- | --------------------------------------------- | --------- |
-| Lubuntu       | Ubuntu con LXQt/LXDE para hardware modesto    | Ubuntu    |
-| Xubuntu       | Ubuntu con Xfce, equilibrio entre rendimiento | Ubuntu    |
-| Linux Lite    | Diseñada para usuarios de Windows             | Ubuntu    |
-| Peppermint OS | Híbrida entre escritorio y nube               | Debian    |
+| Distro        | Descripción                                                | Basada en |
+| ------------- | ---------------------------------------------------------- | --------- |
+| Lubuntu       | Ubuntu con LXQt/LXDE para hardware modesto                 | Ubuntu    |
+| Xubuntu       | Ubuntu con Xfce, equilibrio entre rendimiento y usabilidad | Ubuntu    |
+| Kubuntu       | Ubuntu con software KDE                                    | Ubuntu    |
+| Linux Lite    | Diseñada para principiantes de Linux y usuarios de Windows | Ubuntu    |
+| Peppermint OS | Provee un entorno familiar para sistemas de bajos recursos | Debian    |
 
-## Ciberseguridad
+### Ciberseguridad
 
-| Distro     | Descripción                                                | Basada en  |
-| ---------- | ---------------------------------------------------------- | ---------- |
-| Kali Linux | Herramientas de pentesting y forense digital preinstaladas | Debian     |
-| Parrot OS  | Herramientas de pentesting y forense digital preinstaladas | Debian     |
-| BlackArch  | Repositorio especializado en pentesting                    | Arch Linux |
+| Distro     | Descripción                                                               | Basada en  |
+| ---------- | ------------------------------------------------------------------------- | ---------- |
+| Kali Linux | Desarrollado para pentesters e investigadores de seguridad                | Debian     |
+| Parrot OS  | Desarrollado para hackers, especialistas en seguridad, desarrolladores... | Debian     |
+| BlackArch  | Desarrollado para pentesters e investigadores de seguridad                | Arch Linux |
 
-## Privacidad
+### Privacidad
 
 | Distro   | Descripción                                       | Basada en |
 | -------- | ------------------------------------------------- | --------- |
@@ -65,19 +151,20 @@ distro combina:
 | Whonix   | Aislamiento de red a través de máquinas virtuales | Debian    |
 | Qubes OS | Seguridad por aislamiento (múltiples máquinas)    | Fedora    |
 
-## Gaming
+### Gaming
 
-| Distro   | Descripción                      | Basada en  |
-| -------- | -------------------------------- | ---------- |
-| SteamOS  | Optimizada para Steam y consolas | Arch Linux |
-| Pop!\_OS | Drivers NVIDIA/AMD integrados    | Ubuntu     |
+| Distro   | Descripción                                                                             | Basada en  |
+| -------- | --------------------------------------------------------------------------------------- | ---------- |
+| SteamOS  | Optimizada para Steam y SteamDeck. Garantiza eficiencia y compatibilidad de juegos      | Arch Linux |
+| Pop!\_OS | No es desarrollada para juegos, pero incluye soporte para drivers NVIDIA/AMD integrados | Ubuntu     |
 
-## Enterprise/Servidores
+### Enterprise/Servidores
 
-| Distro             | Descripción                                  | Basada en |
-| ------------------ | -------------------------------------------- | --------- |
-| Red Hat Enterprise | Estándar corporativo basada en suscripciones | -         |
-| CentOS             | Estabilidad empresarial (heredado de RHEL)   | RHEL      |
-| AlmaLinux          | Reemplazo comunitario estable de CentOS 8    | CentOS    |
-| Ubuntu Server      | Servidores y servicios en la nube            | Ubuntu    |
-| openSUSE Leap      | Estabilidad para servidores y empresas       | SUSE      |
+| Distro                          | Descripción                                            | Basada en |
+| ------------------------------- | ------------------------------------------------------ | --------- |
+| Red Hat Enterprise Linux (RHEL) | Estándar corporativo basada en suscripciones           | -         |
+| CentOS                          | Estabilidad empresarial. Descontinuado en 2021         | RHEL      |
+| CentOS Stream                   | Distribución empresarial desarrollada por la comunidad | Fedora    |
+| AlmaLinux                       | Reemplazo comunitario estable de CentOS 8              | CentOS    |
+| Ubuntu Server                   | Servidores y servicios en la nube                      | Ubuntu    |
+| openSUSE                        | Estabilidad para servidores y empresas                 | SUSE      |

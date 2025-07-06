@@ -8,7 +8,8 @@ archivos, reproducir música, navegar por internet).
 
 La **shell** es la encargada de convertir los comandos introducidos, a través de
 la terminal, en instrucciones con las que el computador pueda trabajar, para
-conseguir una respuesta y proporcionársela al usuario a través de la terminal.
+conseguir una respuesta y proporcionársela al usuario a través de la terminal, o
+ejecuta tareas en el sistema.
 
 ## Shells en Linux y macOS
 

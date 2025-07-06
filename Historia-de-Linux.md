@@ -19,13 +19,17 @@ solo tenían soporte para solo un usuario, para solo una terminal.
   </figure>
 </div>
 
-La **terminal** es un dispositivo electrónico utilizado para mandar comandos
-(input) al mainframe y visualizar los resultados (output). Existen dos tipos de
-terminal:
+#### Interfaces en los mainframes
 
-- **Teletipo (tty):** Tipo de terminal en la que los comandos se introducían a
-  través de una especie de máquina de escribir. El comando es escrito en papel y
-  a continuación el resultado es impreso.
+Históricamente, el término **terminal** se refería a los dispositivos físicos
+conectados a un mainframe. Estos dispositivos mandaban _comandos o
+instrucciones_ al mainframe y este devolvía un resultado. Entre las diferentes
+terminales dentro de los mainframes se encuentran:
+
+- **Teletipo (TTY):** Dispositivo electromecánico similar a una máquina de
+  escribir. Los comandos se escribían en papel, se enviaban al mainframe, y el
+  resultado se imprimía. Eran lentos, pero representaban la primera forma de
+  interacción remota con una computadora.
 
   <div align="center">
     <figure>
@@ -36,15 +40,16 @@ terminal:
     </figure>
   </div>
 
-- **Terminal de video (vt):** Tipo de terminal en la que los comandos se
-  introducían a través de un teclado. Tanto el comando como el resultado se
-  visualizan en una pantalla.
+- **Terminal de video (VT):** Terminal que sustituye la impresión en papel por
+  una **pantalla** (monitor). Los comandos y las respuestas se visualizan
+  directamente, y se ingresa texto mediante un teclado. Modelos famosos fueron
+  las **VT100** de DEC.
 
   <div align="center">
     <figure>
       <img
         src="./img/vt.webp"
-        alt="Terminal de video"
+        alt="Terminal de video VT100"
       >
     </figure>
   </div>

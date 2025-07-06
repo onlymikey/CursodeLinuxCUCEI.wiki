@@ -11,5 +11,8 @@
 - [Importancia de Linux](./Importancia-de-Linux)
 - [Distribuciones de Linux](./Distribuciones-de-Linux)
 - [Instalación de Linux](./Instalacion-de-Linux)
+
+## Introducción a la CLI
+
 - [Shells](./Shells)
-- [Comandos](./Comandos)
+- [Introducción a los comandos](./Introduccion-a-los-comandos.md)

@@ -12,6 +12,10 @@
 - [Distribuciones de Linux](./Distribuciones-de-Linux)
 - [Instalación de Linux](./Instalacion-de-Linux)
 
+## Licencias de software
+
+- [Licencias de software](./Licencias-de-software)
+
 ## Introducción a la CLI
 
 - [Shells](./Shells)

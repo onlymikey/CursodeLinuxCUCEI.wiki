@@ -1,15 +1,6 @@
 <!-- @format -->
 
-# Shells
-
-La **shell** es un programa que provee una interfaz de usuario que permite
-interactuar con el SO para la realización de tareas (e.g., trabajar con
-archivos, reproducir música, navegar por internet).
-
-La **shell** es la encargada de convertir los comandos introducidos, a través de
-la terminal, en instrucciones con las que el computador pueda trabajar, para
-conseguir una respuesta y proporcionársela al usuario a través de la terminal, o
-ejecuta tareas en el sistema.
+# Shells en los sistemas operativos
 
 ## Shells en Linux y macOS
 

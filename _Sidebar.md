@@ -18,5 +18,5 @@
 
 ## Introducción a la CLI
 
-- [Shells](./Shells)
+- [Shells en los sistemas operativos](./Shells-en-los-sistemas-operativos)
 - [Introducción a los comandos](./Introduccion-a-los-comandos)

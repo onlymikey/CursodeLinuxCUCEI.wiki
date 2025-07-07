@@ -18,5 +18,6 @@
 
 ## Introducción a la CLI
 
+- [Introducción al shell](./Introduccion-al-shell)
 - [Shells en los sistemas operativos](./Shells-en-los-sistemas-operativos)
 - [Introducción a los comandos](./Introduccion-a-los-comandos)

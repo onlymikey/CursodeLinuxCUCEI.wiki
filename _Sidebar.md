@@ -21,3 +21,7 @@
 - [Introducción al shell](./Introduccion-al-shell)
 - [Shells en los sistemas operativos](./Shells-en-los-sistemas-operativos)
 - [Introducción a los comandos](./Introduccion-a-los-comandos)
+
+---
+
+- [Archivos de texto plano y binarios](./Archivos-de-texto-plano-y-binarios)

@@ -33,3 +33,7 @@
 ## Permisos
 
 - [Atributos de archivos](./Atributos-de-archivos)
+
+---
+
+- [Jerarquía Estándar del Sistema de Archivos (FHS) - Unix-like](./FHS_Unix-like)

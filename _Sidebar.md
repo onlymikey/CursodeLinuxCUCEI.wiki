@@ -16,6 +16,11 @@
 
 - [Licencias de software](./Licencias-de-software)
 
+## Archivos y directorios
+
+- [Introducción-a-los-archivos](./Introduccion-a-los-archivos)
+- [Archivos de texto plano y binarios](./Archivos-de-texto-plano-y-binarios)
+
 ## Introducción a la CLI
 
 - [Introducción al shell](./Introduccion-al-shell)
@@ -23,5 +28,3 @@
 - [Introducción a los comandos](./Introduccion-a-los-comandos)
 
 ---
-
-- [Archivos de texto plano y binarios](./Archivos-de-texto-plano-y-binarios)

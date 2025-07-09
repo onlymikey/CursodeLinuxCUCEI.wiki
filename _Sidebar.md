@@ -20,6 +20,7 @@
 
 - [Introducción-a-los-archivos](./Introduccion-a-los-archivos)
 - [Archivos de texto plano y binarios](./Archivos-de-texto-plano-y-binarios)
+- [Rutas absolutas y relativas](./Rutas-absolutas-y-relativas)
 
 ## Introducción a la CLI
 

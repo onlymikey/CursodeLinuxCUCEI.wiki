@@ -29,3 +29,7 @@
 - [Introducción a los comandos](./Introduccion-a-los-comandos)
 
 ---
+
+## Permisos
+
+- [Atributos de archivos](./Atributos-de-archivos)

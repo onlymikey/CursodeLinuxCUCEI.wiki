@@ -1,6 +1,6 @@
 <!-- @format -->
 
-# Shells en los sistemas operativos
+# Los diferentes tipos de shell
 
 ## Shells en Linux y macOS
 

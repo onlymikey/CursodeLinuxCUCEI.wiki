@@ -1,6 +1,6 @@
 <!-- @format -->
 
-# Introducción al Shell
+# Definición y estructura de un shell
 
 ## Qué es el Shell
 

@@ -1,6 +1,6 @@
 <!-- @format -->
 
-# Introducción a los comandos
+# Definición, sintaxis y tipos de comandos
 
 ## Qué es un comando
 

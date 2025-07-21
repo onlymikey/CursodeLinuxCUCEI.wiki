@@ -24,10 +24,10 @@
 
 ## Introducción a la CLI
 
-- [Introducción al shell](./Introduccion-al-shell)
-- [Shells en los sistemas operativos](./Shells-en-los-sistemas-operativos)
+- [Definición y estructura de un shell](./Definicion-y-estructura-de-un-shell)
+- [Los diferentes tipos de shell](./Los-diferentes-tipos-de-shell)
+- [Definición, sintaxis y tipos de comandos](./Definicion-sintaxis-y-tipos-de-comandos)
 - [Comandos de navegación y gestión de archivos](./Comandos-de-navegacion-y-gestion-de-archivos)
-- [Introducción a los comandos](./Introduccion-a-los-comandos)
 
 ---
 

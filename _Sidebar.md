@@ -35,6 +35,10 @@
 
 - [Atributos de archivos](./Atributos-de-archivos)
 
+## Herramientas Esenciales
+
+- [Compresión y archivado de archivos](./Compresion-y-archivado-de-archivos)
+
 ---
 
 - [Jerarquía Estándar del Sistema de Archivos (FHS) - Unix-like](./FHS_Unix-like)

@@ -26,6 +26,7 @@
 
 - [Introducción al shell](./Introduccion-al-shell)
 - [Shells en los sistemas operativos](./Shells-en-los-sistemas-operativos)
+- [Comandos de navegación y gestión de archivos](./Comandos-de-navegacion-y-gestion-de-archivos)
 - [Introducción a los comandos](./Introduccion-a-los-comandos)
 
 ---

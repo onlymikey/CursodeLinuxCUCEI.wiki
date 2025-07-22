@@ -32,6 +32,7 @@
 ## Documentación y exploración de comandos
 
 - [Man Pages](./Man-pages)
+- [Documentación, búsqueda y consulta de comandos](./Documentacion-busqueda-y-consulta-de-comandos)
 
 ## Permisos
 

@@ -29,7 +29,9 @@
 - [Definición, sintaxis y tipos de comandos](./Definicion-sintaxis-y-tipos-de-comandos)
 - [Comandos de navegación y gestión de archivos](./Comandos-de-navegacion-y-gestion-de-archivos)
 
----
+## Documentación y exploración de comandos
+
+- [Man Pages](./Man-pages)
 
 ## Permisos
 

@@ -29,8 +29,9 @@
 
 ## Introducción a la CLI
 
-- [Definición, sintaxis y tipos de comandos](./Definicion-sintaxis-y-tipos-de-comandos)
+- [Definición, sintaxis de un comando](./Definicion-y-sintaxis-de-un-comando)
 - [Comandos de navegación y gestión de archivos](./Comandos-de-navegacion-y-gestion-de-archivos)
+- [El comando type y los tipos de comandos](./El-comando-type-y-los-tipos-de-comandos)
 
 ## Documentación y exploración de comandos
 

@@ -14,18 +14,15 @@ cuatro tipos de comandos:
   - **Programa interpretado:** Scripts de programas escritos en lenguajes
     interpretados (e.g., shell, Perl, Python, Ruby).
 
-  ```bash
-  mkdir folder1
+  ```console
+  admin@server:~$ mkdir folder1
   ```
 
   Al usar el comando `type` indica la ruta en dónde se encuentra el programa, lo
   cual implícitamente indica que es un o un script o un programa compilado.
 
-  ```bash
-  type mkdir
-  ```
-
-  ```text
+  ```console
+  admin@server:~$ type mkdir
   mkdir is /usr/bin/mkdir
   ```
 
@@ -33,23 +30,20 @@ cuatro tipos de comandos:
   (temporalmente) o a través de los archivos de configuración de la _shell_
   (permanentemente). Por ejemplo, creando la siguiente función:
 
-  ```bash
-  function myfunc() {
+  ```console
+  admin@server:~$ myfunc() {
       echo "Hola, soy una función de shell."
   }
   ```
 
   La salida del comando `type` indicaría que es una función:
 
-  ```bash
-  type myfunc
-  ```
-
-  ```text
+  ```console
+  admin@server:~$ type myfunc
   myfunc is a function
   myfunc ()
   {
-  echo "Hola, soy una función de shell."
+      echo "Hola, soy una función de shell."
   }
   ```
 
@@ -57,17 +51,14 @@ cuatro tipos de comandos:
   un comando existente. Esencialmente, crea un sinónimo para el comando
   original. Por ejemplo, creando el siguiente alias:
 
-  ```bash
-  alias la="ls -A"
+  ```console
+  admin@server:~$ alias la="ls -A"
   ```
 
   Al usar `type`, indica que `ll` es un alias del comando `ls -l`.
 
-  ```bash
-  type la
-  ```
-
-  ```text
+  ```console
+  admin@server:~$ type la
   la is aliased to 'ls -A'
   ```
 
@@ -79,17 +70,14 @@ cuatro tipos de comandos:
 - **Comando de utilidad del shell:** Una función o comando predeterminado que
   está integrado en la _shell_. Por ejemplo:
 
-  ```bash
-  cd /home/user/Documents
+  ```console
+  admin@server:~$ cd /home/admin/Documents
   ```
 
   Al usar el comando `type` indica que es una utilidad integrada en la _shell_.
 
-  ```bash
-  type cd
-  ```
-
-  ```text
+  ```console
+  admin@server:~$ type cd
   cd is a shell builtin
   ```
 

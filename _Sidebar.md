@@ -22,10 +22,13 @@
 - [Archivos de texto plano y binarios](./Archivos-de-texto-plano-y-binarios)
 - [Rutas absolutas y relativas](./Rutas-absolutas-y-relativas)
 
-## Introducción a la CLI
+## Introducción a la shell
 
 - [Definición y estructura de un shell](./Definicion-y-estructura-de-un-shell)
 - [Los diferentes tipos de shell](./Los-diferentes-tipos-de-shell)
+
+## Introducción a la CLI
+
 - [Definición, sintaxis y tipos de comandos](./Definicion-sintaxis-y-tipos-de-comandos)
 - [Comandos de navegación y gestión de archivos](./Comandos-de-navegacion-y-gestion-de-archivos)
 

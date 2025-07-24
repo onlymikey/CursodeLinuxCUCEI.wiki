@@ -38,6 +38,19 @@
 | `tree -L num` | Aplica `tree` mostrando el árbol hasta cierto nivel (subdirectorio)                         |
 | `tree -a`     | Muestra adicionalmente los archivos ocultos                                                 |
 
+### Muestreo de contenido de archivos
+
+| Comando                  | Descripción                                                                                | Ejemplo                         |
+| ------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------- |
+| `head archivo...`        | Imprime las primeras 10 líneas de un archivo                                               | `head nota.md`                  |
+| `head -n num archivo...` | Imprime las primeras `num archivo...` líneas de un archivo                                 | `head -n 5 archivo.txt`         |
+| `tail archivo...`        | Imprime las últimas 10 líneas de un archivo. Usa `-n` para especificar el número de líneas | `tail log.txt`                  |
+| `tail -n num archivo...` | Imprime las últimas `num archivo...` líneas de un archivo                                  | `tail -n 20 archivo.log`        |
+| `more archivo...`        | Imprime el contenido de un archivo página por página                                       | `more log`                      |
+| `less archivo`           | Similar a `more`, pero con funcionalidad extra (e.g., búsqueda interactiva)                | `less main.c`                   |
+| `cat archivo...`         | Concatena el contenido de archivos y lo imprime                                            | `cat archivo1.txt archivo2.txt` |
+| `tac archivo...`         | Similar a `cat`, pero imprime el contenido en orden inverso                                | `tac archivo.txt`               |
+
 ### Muestro de información sobre archivos
 
 | Comando  | Descripción                                                                                         |

@@ -80,36 +80,3 @@ cuatro tipos de comandos:
   admin@server:~$ type cd
   cd is a shell builtin
   ```
-
-## Alias y funciones persistentes
-
-Al crear un alias o una función en la terminal, esta solo es válida durante la
-sesión de la terminal, es decir, es temporal. Para asegurarnos de que estas sean
-permanentes, es necesario declararlos en los archivos de configuración de la
-shell tal como `.bashrc` y `.zshrc`. Por ejemplo:
-
-```bash
-...
-# Aliases
-alias ll='ls -l'
-alias la='ls -A'
-alias l='ls -CF'
-
-# Functions
-hello_user() {
-    if [ "$#" -eq 1 ]; then
-        local user=$1
-        echo "hello, $user"
-    elif [ "$#" -eq 0 ]; then
-        echo "No argument provided."
-    else
-        echo "Too many arguments provided."
-    fi
-}
-```
-
-## Referencias
-
-- Devars E. (s.f.). _Cómo configurar variables de entorno_. Recuperado el 07 de
-  diciembre de 2023 de
-  <https://platzi.com/new-home/clases/2292-terminal/37350-variables-de-entorno/>

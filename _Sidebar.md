@@ -29,6 +29,7 @@
 - [Definición, sintaxis de un comando](./Definicion-y-sintaxis-de-un-comando)
 - [Variables, aliases y funciones](./variables-aliases-y-funciones)
 - [Comandos de navegación y gestión de archivos](./Comandos-de-navegacion-y-gestion-de-archivos)
+- [Wildcards](./Wildcards.md)
 - [El comando type y los tipos de comandos](./El-comando-type-y-los-tipos-de-comandos)
 
 ## Documentación y exploración de comandos

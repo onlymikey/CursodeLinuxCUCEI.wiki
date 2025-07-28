@@ -6,13 +6,14 @@
 
 ### Desplazamiento
 
-| Comando             | Descripción                                                                         | Ejemplo                      |
-| ------------------- | ----------------------------------------------------------------------------------- | ---------------------------- |
-| **pwd**             | Muestra la ruta completa del directorio actual de trabajo (cwd)                     | `pwd`                        |
-| **cd** \[dir\]      | Te posiciona en el directorio especificado                                          | `cd /tmp`                    |
-| **cd** \[~\|$HOME\] | Te posiciona en el directorio home del usuario actual                               | `cd`<br>`cd ~`<br>`cd $HOME` |
-| **cd** -            | Te posiciona en el directorio previo al cwd, es decir, antes de posicionarte al cwd | `cd -`                       |
-| **cd** ..           | Te posiciona en el directorio padre del directorio actual                           | `cd ../images`               |
+| Comando             | Descripción                                                                         | Ejemplo                                  |
+| ------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------- |
+| **pwd**             | Muestra la ruta completa del directorio actual de trabajo (cwd)                     | `pwd`                                    |
+| **cd** \[dir\]      | Te posiciona en el directorio especificado                                          | `cd /tmp`                                |
+| **cd** \[~\|$HOME\] | Te posiciona en el directorio home del usuario actual                               | `cd`<br>`cd ~`<br>`cd $HOME`             |
+| **cd** -            | Te posiciona en el directorio previo al cwd, es decir, antes de posicionarte al cwd | `cd -`                                   |
+| **cd** ..           | Te posiciona en el directorio padre del directorio actual                           | `cd ../images`                           |
+| **cd** ~usuario     | Dado el nombre de usuario, te posiciona en el directorio home de dicho usuario      | `cd ~user`<br>`cd ~admin` <br>`cd ~root` |
 
 ### Listado de archivos
 

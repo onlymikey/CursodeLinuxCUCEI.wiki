@@ -327,4 +327,5 @@ hola_usuario() {
     else
         echo "Error: no se proporcionaron argumentos"
         echo "Solución: Proporciona mínimo un argumento"
+}
 ```

@@ -26,16 +26,19 @@
 
 - [Definición y estructura de un shell](./Definicion-y-estructura-de-un-shell)
 - [Los diferentes tipos de shell](./Los-diferentes-tipos-de-shell)
-- [Definición, sintaxis de un comando](./Definicion-y-sintaxis-de-un-comando)
+- [Definición y sintaxis de un comando](./Definicion-y-sintaxis-de-un-comando)
 - [Variables, aliases y funciones](./variables-aliases-y-funciones)
+
+## Manipulación de archivos y directorios
+
 - [Comandos de navegación y gestión de archivos](./Comandos-de-navegacion-y-gestion-de-archivos)
 - [Wildcards](./Wildcards)
-- [El comando type y los tipos de comandos](./El-comando-type-y-los-tipos-de-comandos)
 
 ## Documentación y exploración de comandos
 
+- [El comando type y los tipos de comandos](./El-comando-type-y-los-tipos-de-comandos)
 - [Man Pages](./Man-pages)
-- [Documentación, búsqueda y consulta de comandos](./Documentacion-busqueda-y-consulta-de-comandos)
+- [Documentación, búsqueda y consulta de comandos](./Documentacion-busqueda-y-consulta-de-comandos.md)
 
 ## Permisos
 

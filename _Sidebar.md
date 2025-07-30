@@ -40,6 +40,10 @@
 - [Man Pages](./Man-pages)
 - [Documentación, búsqueda y consulta de comandos](./Documentacion-busqueda-y-consulta-de-comandos.md)
 
+## Redireccionamiento
+
+- [Standard input, output, y error](./Standard-input-output-y-error)
+
 ## Permisos
 
 - [Atributos de archivos](./Atributos-de-archivos)

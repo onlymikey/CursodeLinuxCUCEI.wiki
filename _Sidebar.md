@@ -44,6 +44,7 @@
 
 - [Standard input, output, y error](./Standard-input-output-y-error)
 - [Redireccionamiento de output](./Redireccionamiento-de-output)
+- [Pipelines](./Pipelines)
 
 ## Permisos
 

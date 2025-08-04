@@ -10,6 +10,8 @@ Los **sistemas mainframes** fueron aquellas computadoras gigantes y costosas
 utilizadas principalmente por las compañías. En un principio las _mainframes_
 solo tenían soporte para solo un usuario, para solo una terminal.
 
+![Mainframe](./img/mainframe.webp)
+
 <div align="center">
   <figure>
     <img

@@ -37,6 +37,10 @@ man rm
 
 ## Secciones dentro de un man page
 
+> [!TIP]
+>
+> Para más información, puedes ejecutar el comando `man 7 man-pages`
+
 Las secciones dentro de un _man page_ pueden cambiar según el comando, sin
 embargo, por lo general, los _man pages_ suelen compartir las siguientes
 secciones:
@@ -144,6 +148,10 @@ secciones:
   ```
 
 ## Organización de man pages por secciones
+
+> [!TIP]
+>
+> Para más información, puedes ejecutar el comando `man 7 man-pages`
 
 Existen diferentes tipos de _man pages_ organizados por secciones. Los _man
 pages_ mostrados previamente son _comandos generales_ (o _comandos de usuario_),

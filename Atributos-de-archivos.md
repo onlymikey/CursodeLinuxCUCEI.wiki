@@ -2,26 +2,10 @@
 
 # Atributos de archivos
 
-En Linux por defecto se utiliza el _sistema de archivos_ **ext4** y, en
-distribuciones antiguas, el **ext3**. Estos sistemas de archivos implementan los
-_atributos del archivo_ a todos los archivos sin importar su tipo.
-
-Para visualizar los _atributos de un archivo_, podemos utilizar el comando
-`ls -l`:
-
-```console
-admin@server:~$ touch main.c
-admin@server:~$ ls -l main.c
-total 0
--rw-r--r-- 1 admin admin 0 Jul  8 07:21 main.c
-```
-
-Los primeros diez caracteres del archivo (`-rw-r--r--`) representan los
-**atributos del archivo**, siendo el primer carácter el **tipo de archivo** `-`
-y los siguientes nueve caracteres (`rw-r--r--`) el **modo del archivo**
-(permisos del archivo).
-
 ## Tipos de archivos
+
+Antes de discutir, qué son los _atributos de archivos_, hablaremos un poco
+acerca sobre los tipos de archivos.
 
 En Linux y UNIX, **todo es un archivo**: archivos normales, directorios,
 terminales, dispositivos de almacenamiento (e.g., HDD, SSD, USB) periféricos
@@ -38,6 +22,27 @@ A continuación se muestra una tabla con los diferentes _tipos de archivos_:
 |    s     | Socket                       | Archivos usados para la comunicación de redes entre procesos                                                                                                                     |
 |    p     | Tubería nombrada             | Representa archivos FIFO, usados para la comunicación entre procesos                                                                                                             |
 |    b     | Archivo de bloque especial   | Archivos que manejan información en bloques, como discos duros o unidades USB. Se encuentran ubicados en `/dev`                                                                  |
+
+## Qué son los atributos de archivos
+
+En Linux por defecto se utiliza el _sistema de archivos_ **ext4** y, en
+distribuciones antiguas, el **ext3**. Estos sistemas de archivos implementan los
+_atributos de archivo_ a todos los archivos sin importar su tipo.
+
+Para visualizar los _atributos de un archivo_, podemos utilizar el comando
+`ls -l`:
+
+```console
+admin@server:~$ touch main.c
+admin@server:~$ ls -l main.c
+total 0
+-rw-r--r-- 1 admin admin 0 Jul  8 07:21 main.c
+```
+
+Los primeros diez caracteres del archivo (`-rw-r--r--`) representan los
+**atributos del archivo**, siendo el primer carácter el **tipo de archivo** `-`
+y los siguientes nueve caracteres (`rw-r--r--`) el **modo del archivo**
+(permisos del archivo).
 
 ## Modo del archivo (permisos del archivo)
 

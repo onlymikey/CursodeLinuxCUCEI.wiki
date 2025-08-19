@@ -52,6 +52,7 @@
 
 ## Herramientas Esenciales
 
+- [Package manager](./Package-manager)
 - [Compresión y archivado de archivos](./Compresion-y-archivado-de-archivos)
 - [Optimización y conversion de archivos](./Optimizacion-y-conversion-de-archivos)
 

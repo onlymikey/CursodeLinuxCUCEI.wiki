@@ -145,10 +145,6 @@ con las operaciones básicas de cada uno de los _package managers_ más comunes:
 > - Salida con colores y barras de progreso
 > - Combinación de funcionalidades de `apt-get` y `apt-cache`
 
-La nota original está perfecta para el contexto de tu documento. La ubicación es
-ideal porque aparece justo antes de que los estudiantes vean los comandos en la
-tabla.
-
 | Acción                                                         | APT                                                                | dnf                                          | yum                  | Pacman                                                                                    |
 | -------------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------- |
 | Buscar un paquete                                              | `apt search pkg`                                                   | `dnf search pkg`                             | `yum search pkg`     | `pacman -Ss pkg`                                                                          |

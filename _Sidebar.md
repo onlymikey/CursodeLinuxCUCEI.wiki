@@ -38,7 +38,7 @@
 
 - [El comando type y los tipos de comandos](./El-comando-type-y-los-tipos-de-comandos)
 - [Man Pages](./Man-pages)
-- [Documentación, búsqueda y consulta de comandos](./Documentacion-busqueda-y-consulta-de-comandos.md)
+- [Documentación, búsqueda y consulta de comandos](./Documentacion-busqueda-y-consulta-de-comandos)
 
 ## Redireccionamiento
 
